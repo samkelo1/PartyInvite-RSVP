@@ -1,31 +1,24 @@
-﻿
-@{
-Layout = null;
+﻿@{
+    ViewBag.Title = "You’re invited";
 }
-<html>
-<head>
-    <meta name="viewport" content="width=device-width" />
-    <link href="~/Content/Style.css" rel="stylesheet" />
-    <link href="~/Content/bootstrap.css" rel="stylesheet" />
-    <title>Index</title>
-    <style>
-        .btn a {
-            color: white;
-            text-decoration: none;
-        }
-
-        body {
-            background-color: #F1F1F1;
-        }
-    </style>
-</head>
-<body>
-    <div class="text-center">
-        <h2>We're going to have an exciting party!</h2>
-        <h3>And you are invited</h3>
-        <div class="btn btn-success">
-            @Html.ActionLink("RSVP Now", "RsvpForm")
+<section class="hero-card">
+    <div class="hero-copy">
+        <p class="eyebrow">A little something to celebrate</p>
+        <h1>Good times are better together.</h1>
+        <p class="hero-lead">We’re getting together for an unforgettable evening, and we’d love to have you there.</p>
+        <div class="hero-actions">
+            @Html.ActionLink("RSVP now", "RsvpForm", "Home", null, new { @class = "btn btn-primary btn-lg" })
+            <span class="action-note">It only takes a minute</span>
         </div>
     </div>
-</body>
-</html>
+    <div class="hero-art" aria-hidden="true">
+        <span class="confetti confetti-one"></span><span class="confetti confetti-two"></span>
+        <span class="confetti confetti-three"></span><span class="confetti confetti-four"></span>
+        <div class="sun"></div><div class="celebration-mark">✦</div>
+    </div>
+</section>
+<section class="feature-row" aria-label="Event highlights">
+    <article><span class="feature-icon">♥</span><h2>Come as you are</h2><p>No dress code, no pressure—just bring your best energy.</p></article>
+    <article><span class="feature-icon">✦</span><h2>Save your spot</h2><p>Tell us if you can make it so we can plan something wonderful.</p></article>
+    <article><span class="feature-icon">♧</span><h2>Bring your smile</h2><p>Good company and great memories are guaranteed.</p></article>
+</section>

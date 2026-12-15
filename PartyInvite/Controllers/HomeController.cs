@@ -1,8 +1,5 @@
 ﻿using PartyInvite.Models;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web;
 using System.Web.Mvc;
 
 namespace PartyInvite.Controllers
@@ -24,18 +21,18 @@ namespace PartyInvite.Controllers
         }
 
         [HttpPost]
-       
-        public ViewResult RsvpForm(GuestResponse guestResponse)
+        [ValidateAntiForgeryToken]
+        public ActionResult RsvpForm(GuestResponse guestResponse)
         {
             if (ModelState.IsValid)
             {
-                // TODO: Email response to the party organizer
+                // Configure a mail provider outside source control before enabling notifications.
+                // Never store SMTP credentials in a view or in this repository.
                 return View("Thanks", guestResponse);
             }
             else
             {
-                // there is a validation error
-                return View();
+                return View(guestResponse);
             }
         }
     }

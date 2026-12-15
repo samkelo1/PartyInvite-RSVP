@@ -1,21 +1,17 @@
 # Security Policy
 
-## Supported Versions
+This application targets ASP.NET MVC 5 on .NET Framework 4.8. Keep the
+framework, NuGet packages, and hosting platform patched before deploying.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+## Supported versions
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+| Version | Supported |
+| ------- | --------- |
+| Current | Yes       |
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Please open a private security advisory for this repository or contact the
+maintainer directly. Do not include credentials or exploit details in a public
+issue. Credentials that were previously committed must be revoked and rotated
+immediately.
